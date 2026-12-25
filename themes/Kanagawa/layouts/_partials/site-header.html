@@ -1,0 +1,15 @@
+<header class="site-header">
+    <div class="site-title"{{ if .IsHome }} role="heading" aria-level="1"{{ end }}>
+      <svg viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="62" height="62" rx="3" ry="3" stroke="currentColor" stroke-width="2"/>
+        <path d="M17 44 V20 L27 33 L37 20 V44 H47" stroke="currentColor" stroke-width="4"
+              stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2"/>
+      </svg>
+      <span>{{ .Site.Title }}</span>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href='{{ .Site.Home.RelPermalink }}'{{ if .IsHome }} aria-current="page"{{ end }}>About</a>
+      <a href='{{ "writing/" | relURL }}'{{ if eq .Section "writing" }} aria-current="{{ if .IsSection }}page{{ else }}location{{ end }}"{{ end }}>Writing</a>
+      <a href='{{ "projects/" | relURL }}'{{ if eq .Section "projects" }} aria-current="{{ if .IsSection }}page{{ else }}location{{ end }}"{{ end }}>Projects</a>
+    </nav>
+</header>

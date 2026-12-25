@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-us">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dotloom · Matt Labrecque</title>
+  <link rel="icon" type="image/svg+xml" href="/ml-favicon.svg">
+  
+  <link rel="preload" href="/annotationm-regular.ttf" as="font" type="font/ttf" crossorigin>
+  
+  <link rel="stylesheet" href="/css/kanagawa.93a5a60de11163a3daa5b599edd2ebc95d3777a59b59681aa11a329ef31d785e.css">
+</head>
+<body>
+  <main>
+    <header class="site-header">
+    <div class="site-title">
+      <svg viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="62" height="62" rx="3" ry="3" stroke="currentColor" stroke-width="2"/>
+        <path d="M17 44 V20 L27 33 L37 20 V44 H47" stroke="currentColor" stroke-width="4"
+              stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2"/>
+      </svg>
+      <span>Matt Labrecque</span>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href='/'>About</a>
+      <a href='/writing/'>Writing</a>
+      <a href='/projects/' aria-current="location">Projects</a>
+    </nav>
+</header>
+
+    
+  <article class="prose">
+    <h1>Dotloom</h1>
+    <p>Dotloom is an atomic, reproducible dotfile management utility for Linux and
+macOS. I began working on it in late 2026 as a learning project.</p>
+<h2 id="design-goals">Design goals</h2>
+<ul>
+<li>Apply changes atomically.</li>
+<li>Support rollbacks.</li>
+<li>Ship a single binary with no external dependencies such as Perl.</li>
+</ul>
+<h2 id="starting-over">Starting over</h2>
+<p>I won&rsquo;t lie, when I first started this project I thought it would be pretty
+simple to build. After all, I once built a dotfile management utility in less
+than a day on my old Linux laptop in Go, so how much more difficult would
+building it to be atomic be?</p>
+<p>As it turns out, a lot more difficult than I expected.</p>
+<p>In my excitement to start building, I rushed in without a plan and very quickly
+got to the point where I had an entire mess of code all mish-mashed with AI
+generated scripts to try and help make sense of the thing. But this wasn&rsquo;t at
+all what I wanted.</p>
+<p>No, I decided that I wanted to start over, with proper design and implementation
+of each feature and tracking everything on my trusty whiteboard so I know where
+everything is going to be. Also almost all the code would be written by hand,
+with minimal assistance from AI as I wanted to learn how to build this software
+and I want to be able to be put in front of a whiteboard anywhere and explain
+exactly what my code does.</p>
+<p>So ironically, in the end the best way to start building dotloom was to blow
+everything up and start over from scratch again.</p>
+
+  </article>
+
+  </main>
+</body>
+</html>

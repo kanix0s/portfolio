@@ -1,0 +1,28 @@
+{{ define "main" }}
+  {{ if not .IsHome }}
+    <h1>{{ .Title }}</h1>
+  {{ end }}
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ if not .IsHome }}
+    {{ with .Pages }}
+      {{ if in (slice "writing" "projects") $.Section }}
+        <ol class="entry-list" role="list">
+          {{ range .ByPublishDate.Reverse }}
+            <li>
+              <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              {{ if not .PublishDate.IsZero }}
+                <time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate | time.Format ":date_long" }}</time>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ol>
+      {{ else }}
+        <ul>
+          {{ range . }}
+            <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+          {{ end }}
+        </ul>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

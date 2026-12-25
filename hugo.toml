@@ -1,0 +1,7 @@
+baseURL = 'https://mlabrecque.dev'
+locale = 'en-us'
+title = 'Matt Labrecque'
+theme = 'Kanagawa'
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

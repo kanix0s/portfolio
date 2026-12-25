@@ -1,0 +1,15 @@
+{{ define "main" }}
+  <article class="prose">
+    {{ if in (slice "writing" "projects") .Section }}
+      <header class="entry-header">
+        <h1>{{ .Title }}</h1>
+        {{ if not .PublishDate.IsZero }}
+          <time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate | time.Format ":date_long" }}</time>
+        {{ end }}
+      </header>
+    {{ else }}
+      <h1>{{ .Title }}</h1>
+    {{ end }}
+    {{ .Content }}
+  </article>
+{{ end }}

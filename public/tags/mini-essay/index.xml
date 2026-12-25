@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mini-Essay on Matt Labrecque</title>
+		<link>http://localhost:1313/tags/mini-essay/</link>
+		<description>Recent content in Mini-Essay on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/tags/mini-essay/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611241859-how-to-judge-technology/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611241859-how-to-judge-technology/</guid>
+				<description>&lt;h3 id=&#34;how-to-judge-technology&#34;&gt;How to judge technology&lt;/h3&gt;&#xA;&lt;p&gt;In the book, &amp;ldquo;Digital Minimalism&amp;rdquo;, author Cal Newport argues about the importance of building frameworks and series of questions one can use to determine if a new app or piece of technology should be welcomed/integrated into one&amp;rsquo;s life. Here&amp;rsquo;s what I&amp;rsquo;ve come up with for myself based on his writings:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Does this new technology solve a problem that I am actively  dealing with?&lt;/li&gt;&#xA;&lt;li&gt;If so, is this the best way to use technology to solve the problem?&lt;/li&gt;&#xA;&lt;li&gt;What trade-off is there for using this technology?&lt;/li&gt;&#xA;&lt;li&gt;Is there a non-digital method which is as easy/simple to use which would solve the problem?&lt;/li&gt;&#xA;&lt;li&gt;What restrictions should I have around using this tech to maximize the benefits and minimize the costs?&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;However, I think that this framework can also be expanded to also include using LLM tools such as Claude, and we can create a series of questions about those as well, namely through the question &amp;ldquo;Am I using AI to automate tedium, or to automate cognitive load?&amp;rdquo; This is important especially when I&amp;rsquo;m using skills such as my Socratic skill to help with mathematics, because am I having the LLM do the figuring out or am I leading the LLM and learning the material.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611261215-my-notetaking-method/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611261215-my-notetaking-method/</guid>
+				<description>&lt;h3 id=&#34;my-notetaking-method&#34;&gt;My Notetaking Method&lt;/h3&gt;&#xA;&lt;p&gt;![[Drawing 2026-11-26 12.16.00.excalidraw|600]]&#xA;I&amp;rsquo;ve slowly been figuring out how I want to differentiate from both my digital notes and my physical notebook, and I&amp;rsquo;m getting to a point where I&amp;rsquo;m happy with it. The method I&amp;rsquo;m planning is I will have three physical notebooks, two Moleskines and a Field Journal. One Moleskine is for general journaling and writing (see Cal Newport&amp;rsquo;s &amp;ldquo;Letters to Yourself&amp;rdquo; from Digital Minimalism), while the other is for fleshing out poetry ideas before I type them into the computer. The field journal is what I always keep on me in my pocket (such as when I&amp;rsquo;m at work or at school) and I can use it to quickly jot down poetry ideas or thoughts).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611272321-on-the-mini-essays/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611272321-on-the-mini-essays/</guid>
+				<description>&lt;h3 id=&#34;on-the-mini-essay&#34;&gt;On the Mini-Essay&lt;/h3&gt;&#xA;&lt;p&gt;I was listening to Odysseys while doing chores around the apartment today, and he was discussing the importance of writing what he referred to as &amp;ldquo;Mini-Essays&amp;rdquo; (essays of about 300-500 words in length) as a means to learn how to better explain one&amp;rsquo;s ideas and thoughts, as well as being a way one could see holes in his knowledge of a given topic/interest.&lt;/p&gt;&#xA;&lt;p&gt;I think he has a very good point with that, as when I apply a similar technique in my own notes through these &amp;ldquo;output&amp;rdquo; notes that I write, that I find the same benefits from his mini-essays. However, I would argue that his 300-500 word range should really be more of a limit, as I&amp;rsquo;d be willing to read a great work of 250 words than a slop of 500 words.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202612222047-on-the-second-brain/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202612222047-on-the-second-brain/</guid>
+				<description>&lt;h3 id=&#34;202612222047-on-the-second-brain&#34;&gt;202612222047-on-the-second-brain&lt;/h3&gt;&#xA;&lt;p&gt;I do sometimes find it hard to watch when I see people automating their entire note taking/self-reflection workflors by using tools such as Claude Code and Obsidian, then acting like it&amp;rsquo;s connecting their knowledge in ways they never would have thought of doing. I&amp;rsquo;m also aware that this sounds slightly hypocritical coming from me, as I use Obsidian and will automate data processing within my database using tools such as Hermes. But I think one can make an active separation between the two use cases.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202612222109-on-the-split-between-tedium-and-cognition/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202612222109-on-the-split-between-tedium-and-cognition/</guid>
+				<description>&lt;h3 id=&#34;202612222109-on-the-split-between-tedium-and-cognition&#34;&gt;202612222109-on-the-split-between-tedium-and-cognition&lt;/h3&gt;&#xA;&lt;p&gt;I was speaking with Ingrid yesterday about Cal Newport and his idea of how we should use LLMs and AI to &amp;ldquo;automate tedium and not cognition&amp;rdquo; and Ingrid brought up a fantastic point by simply asking how does one know when tedium ends and cognition begins?&lt;/p&gt;&#xA;&lt;p&gt;I think it&amp;rsquo;s a good question to ask, as in many cases it isn&amp;rsquo;t as clear cut as many people like to think: One might think they&amp;rsquo;re automating tedium by having AI write boilerplate code, but what if they&amp;rsquo;re introducting a concept they&amp;rsquo;re not familiar with (such as writing git calls in go using &lt;code&gt;go-git&lt;/code&gt;?) Or if they&amp;rsquo;re automating inventory management of their zettelkasten but introducing LLM generated notes that they haven&amp;rsquo;t fully automated themselves?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

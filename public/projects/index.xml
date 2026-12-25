@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Projects on Matt Labrecque</title>
+		<link>http://localhost:1313/projects/</link>
+		<description>Recent content in Projects on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>TinyVoice</title>
+				<link>http://localhost:1313/projects/tinyvoice/</link>
+				<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/tinyvoice/</guid>
+				<description>&lt;p&gt;TinyVoice was a project I did over the weekend as I was frusturated with the&#xA;current options available for ML assisted voice dictation. The two major ones&#xA;which were available are WisprFlow and Granola, but both had things I didn&amp;rsquo;t&#xA;like. Not only are both proprietary, but they both are trying to focus more on&#xA;doing meeting notes so they&amp;rsquo;re not even fully designed for voice dictation.&lt;/p&gt;&#xA;&lt;p&gt;What about the open source options available? Well the most popular one is&#xA;FluidVoice, and I really wanted to give it a shot but my goodness. How much bulk&#xA;can one dictation app have? Apparently the answer is all of it, the application&#xA;was a slow, buggy mess on my laptop with so many additional effects which&#xA;weren&amp;rsquo;t necessary I was getting a headache just from it.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

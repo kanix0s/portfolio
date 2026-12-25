@@ -1,0 +1,215 @@
+/* Kanagawa Wave (dark) and Lotus (light), from rebelot/kanagawa.nvim. */
+@font-face {
+	font-family: "Annotation Mono";
+	src: url("../annotationm-regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	color-scheme: light dark;
+	--color-bg: light-dark(#f2ecbc, #1f1f28);
+	--color-surface: light-dark(#e5ddb0, #2a2a37);
+	--color-text: light-dark(#545464, #dcd7ba);
+	--color-heading: light-dark(#43436c, #e6c384);
+	--color-muted: light-dark(color-mix(in srgb, #716e61 65%, #545464), #c8c093);
+	--color-link: light-dark(#5d57a3, #7e9cd8);
+	--color-hover: light-dark(#624c83, #7aa89f);
+	--color-border: light-dark(#d5cea3, #363646);
+	--color-selection: light-dark(#b5cbd2, #2d4f67);
+
+	--page-width: 44rem;
+	--gutter: clamp(1rem, 4vw, 2rem);
+	--radius: 0.5rem;
+	--brand-logo-size: 3rem;
+
+	background: var(--color-bg);
+	color: var(--color-text);
+}
+
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+
+/* Page frame */
+body {
+	display: flex;
+	flex-direction: column;
+	min-block-size: 100svh;
+	max-inline-size: var(--page-width);
+	margin: 0 auto;
+	padding-left: max(var(--gutter), env(safe-area-inset-left));
+	padding-right: max(var(--gutter), env(safe-area-inset-right));
+	font-family: "Annotation Mono", system-ui;
+	line-height: 1.65;
+	overflow-wrap: break-word;
+	-webkit-text-size-adjust: 100%;
+}
+
+main {
+	flex: 1;
+	padding-block: clamp(1.5rem, 5vw, 3rem);
+}
+
+.site-title {
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	gap: 0.5em;
+}
+
+.site-title svg {
+	flex: none;
+	inline-size: var(--brand-logo-size);
+	block-size: var(--brand-logo-size);
+}
+
+.site-nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin-block: 1rem 1.5rem;
+	border-block-end: 1px solid var(--color-border);
+	font-size: clamp(1rem, 3vw, 1.25rem);
+}
+
+.site-nav a {
+	padding: 0.5rem clamp(0.5rem, 3vw, 1.25rem);
+	border-block-end: 3px solid transparent;
+	color: var(--color-text);
+	text-decoration: none;
+}
+
+.site-nav a:is(:hover, :focus-visible, [aria-current]) {
+	border-block-end-color: currentColor;
+	color: var(--color-hover);
+}
+
+.site-nav a[aria-current] {
+	font-weight: 700;
+}
+
+/* Reading rhythm */
+:where(main) h1,
+.site-title {
+	color: var(--color-heading);
+	font-size: clamp(1.625rem, 5vw, 2.5rem);
+	line-height: 1.15;
+}
+
+:where(main) :is(h2, h3, h4) {
+	color: var(--color-heading);
+	margin-block: 1.6em 0.5em;
+	line-height: 1.25;
+}
+
+:where(main) :is(p, ul, ol, blockquote, pre, table) {
+	margin-block: 1em;
+}
+
+:where(main) :is(ul, ol) { padding-inline-start: 1.5em; }
+:where(main) li + li { margin-block-start: 0.35em; }
+
+.entry-list {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.entry-list li + li { margin-block-start: 1em; }
+
+.entry-list time {
+	display: block;
+	font-size: 0.875rem;
+}
+
+.entry-header {
+	margin-block-end: 2rem;
+	text-align: center;
+}
+
+.entry-header h1 { margin-block: 0 0.5rem; }
+
+:where(main, .prose) > :first-child { margin-block-start: 0; }
+:where(main, .prose) > :last-child { margin-block-end: 0; }
+
+blockquote {
+	margin-inline: 0;
+	padding: 0.5em 1em;
+	border-inline-start: 3px solid var(--color-hover);
+	background: var(--color-surface);
+}
+
+blockquote > :first-child { margin-block-start: 0; }
+blockquote > :last-child { margin-block-end: 0; }
+
+hr {
+	margin-block: 2rem;
+	border: 0;
+	border-block-start: 1px solid var(--color-border);
+}
+
+/* Links and interaction */
+a {
+	color: var(--color-link);
+	text-decoration-thickness: 0.08em;
+	text-underline-offset: 0.2em;
+}
+
+@media (hover: hover) {
+	a:hover { color: var(--color-hover); }
+}
+
+:focus-visible {
+	outline: 2px solid var(--color-link);
+	outline-offset: 3px;
+}
+
+::selection {
+	background: var(--color-selection);
+	color: light-dark(#43436c, #dcd7ba);
+}
+
+/* Media and overflow */
+:where(img, picture, video, canvas, iframe, svg) { max-inline-size: 100%; }
+:where(img, video, canvas) { block-size: auto; }
+
+:not(pre) > code {
+	padding: 0.1em 0.3em;
+	border-radius: 0.25rem;
+	background: var(--color-surface);
+	overflow-wrap: anywhere;
+}
+
+pre {
+	padding: 1rem;
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius);
+	background: var(--color-surface);
+	overflow-x: auto;
+	font-size: 0.875rem;
+}
+
+.astro-code {
+	background: light-dark(var(--shiki-light-bg), var(--shiki-dark-bg));
+}
+
+.astro-code,
+.astro-code span {
+	color: light-dark(var(--shiki-light, currentColor), var(--shiki-dark, currentColor));
+}
+
+table {
+	display: block;
+	max-inline-size: 100%;
+	overflow-x: auto;
+	border-collapse: collapse;
+}
+
+:where(th, td) {
+	padding: 0.5em 0.75em;
+	border: 1px solid var(--color-border);
+}
+
+th { background: var(--color-surface); }

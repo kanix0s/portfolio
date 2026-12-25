@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ block "title" . }}{{ if and (not .IsHome) .Title }}{{ .Title }} · {{ end }}{{ .Site.Title }}{{ end }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ "ml-favicon.svg" | relURL }}">
+  {{ $font := resources.Get "annotationm-regular.ttf" }}
+  <link rel="preload" href="{{ $font.RelPermalink }}" as="font" type="font/ttf" crossorigin>
+  {{ $stylesheet := resources.Get "css/kanagawa.css" | fingerprint }}
+  <link rel="stylesheet" href="{{ $stylesheet.RelPermalink }}">
+</head>
+<body>
+  <main>
+    {{ partial "site-header.html" . }}
+    {{ block "main" . }}{{ end }}
+  </main>
+</body>
+</html>

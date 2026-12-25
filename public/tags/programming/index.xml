@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Programming on Matt Labrecque</title>
+		<link>http://localhost:1313/tags/programming/</link>
+		<description>Recent content in Programming on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202612102237-neovim-config/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202612102237-neovim-config/</guid>
+				<description>&lt;h1 id=&#34;neovim-config&#34;&gt;Neovim-config&lt;/h1&gt;&#xA;&lt;p&gt;The Neovim config lives at &lt;code&gt;~/.config/nvim&lt;/code&gt; and is a single &lt;code&gt;init.lua&lt;/code&gt; — no plugin manager, no lazy loading. It uses Neovim&amp;rsquo;s built-in &lt;code&gt;vim.pack.add()&lt;/code&gt; for plugins, with &lt;code&gt;nvim-pack-lock.json&lt;/code&gt; pinning revisions. The whole thing is built around one plugin, &lt;strong&gt;mini.nvim&lt;/strong&gt;, plus an LSP config and a colorscheme.&lt;/p&gt;&#xA;&lt;h2 id=&#34;general-settings&#34;&gt;General settings&lt;/h2&gt;&#xA;&lt;p&gt;Set as &lt;code&gt;vim.o&lt;/code&gt; options at the top of &lt;code&gt;init.lua&lt;/code&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Line numbers on, and relative (&lt;code&gt;number&lt;/code&gt; + &lt;code&gt;relativenumber&lt;/code&gt;)&lt;/li&gt;&#xA;&lt;li&gt;No swap file (&lt;code&gt;swapfile = false&lt;/code&gt;)&lt;/li&gt;&#xA;&lt;li&gt;Smooth scrolling on (&lt;code&gt;smoothscroll = true&lt;/code&gt;)&lt;/li&gt;&#xA;&lt;li&gt;No mode shown in the command line (&lt;code&gt;showmode = false&lt;/code&gt;) — the statusline shows the mode instead&lt;/li&gt;&#xA;&lt;li&gt;2-space tabs (&lt;code&gt;tabstop = 2&lt;/code&gt;)&lt;/li&gt;&#xA;&lt;li&gt;80-column text: &lt;code&gt;textwidth = 80&lt;/code&gt; with a &lt;code&gt;colorcolumn&lt;/code&gt; at 80&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;plugins&#34;&gt;Plugins&lt;/h2&gt;&#xA;&lt;p&gt;Installed via &lt;code&gt;vim.pack.add()&lt;/code&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

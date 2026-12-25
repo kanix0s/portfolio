@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Note-Taking on Matt Labrecque</title>
+		<link>http://localhost:1313/tags/note-taking/</link>
+		<description>Recent content in Note-Taking on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/tags/note-taking/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611261215-my-notetaking-method/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611261215-my-notetaking-method/</guid>
+				<description>&lt;h3 id=&#34;my-notetaking-method&#34;&gt;My Notetaking Method&lt;/h3&gt;&#xA;&lt;p&gt;![[Drawing 2026-11-26 12.16.00.excalidraw|600]]&#xA;I&amp;rsquo;ve slowly been figuring out how I want to differentiate from both my digital notes and my physical notebook, and I&amp;rsquo;m getting to a point where I&amp;rsquo;m happy with it. The method I&amp;rsquo;m planning is I will have three physical notebooks, two Moleskines and a Field Journal. One Moleskine is for general journaling and writing (see Cal Newport&amp;rsquo;s &amp;ldquo;Letters to Yourself&amp;rdquo; from Digital Minimalism), while the other is for fleshing out poetry ideas before I type them into the computer. The field journal is what I always keep on me in my pocket (such as when I&amp;rsquo;m at work or at school) and I can use it to quickly jot down poetry ideas or thoughts).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611272321-on-the-mini-essays/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611272321-on-the-mini-essays/</guid>
+				<description>&lt;h3 id=&#34;on-the-mini-essay&#34;&gt;On the Mini-Essay&lt;/h3&gt;&#xA;&lt;p&gt;I was listening to Odysseys while doing chores around the apartment today, and he was discussing the importance of writing what he referred to as &amp;ldquo;Mini-Essays&amp;rdquo; (essays of about 300-500 words in length) as a means to learn how to better explain one&amp;rsquo;s ideas and thoughts, as well as being a way one could see holes in his knowledge of a given topic/interest.&lt;/p&gt;&#xA;&lt;p&gt;I think he has a very good point with that, as when I apply a similar technique in my own notes through these &amp;ldquo;output&amp;rdquo; notes that I write, that I find the same benefits from his mini-essays. However, I would argue that his 300-500 word range should really be more of a limit, as I&amp;rsquo;d be willing to read a great work of 250 words than a slop of 500 words.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

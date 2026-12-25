@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Digital-Ethics on Matt Labrecque</title>
+		<link>http://localhost:1313/tags/digital-ethics/</link>
+		<description>Recent content in Digital-Ethics on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/tags/digital-ethics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611241859-how-to-judge-technology/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611241859-how-to-judge-technology/</guid>
+				<description>&lt;h3 id=&#34;how-to-judge-technology&#34;&gt;How to judge technology&lt;/h3&gt;&#xA;&lt;p&gt;In the book, &amp;ldquo;Digital Minimalism&amp;rdquo;, author Cal Newport argues about the importance of building frameworks and series of questions one can use to determine if a new app or piece of technology should be welcomed/integrated into one&amp;rsquo;s life. Here&amp;rsquo;s what I&amp;rsquo;ve come up with for myself based on his writings:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Does this new technology solve a problem that I am actively  dealing with?&lt;/li&gt;&#xA;&lt;li&gt;If so, is this the best way to use technology to solve the problem?&lt;/li&gt;&#xA;&lt;li&gt;What trade-off is there for using this technology?&lt;/li&gt;&#xA;&lt;li&gt;Is there a non-digital method which is as easy/simple to use which would solve the problem?&lt;/li&gt;&#xA;&lt;li&gt;What restrictions should I have around using this tech to maximize the benefits and minimize the costs?&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;However, I think that this framework can also be expanded to also include using LLM tools such as Claude, and we can create a series of questions about those as well, namely through the question &amp;ldquo;Am I using AI to automate tedium, or to automate cognitive load?&amp;rdquo; This is important especially when I&amp;rsquo;m using skills such as my Socratic skill to help with mathematics, because am I having the LLM do the figuring out or am I leading the LLM and learning the material.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202611261215-my-notetaking-method/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202611261215-my-notetaking-method/</guid>
+				<description>&lt;h3 id=&#34;my-notetaking-method&#34;&gt;My Notetaking Method&lt;/h3&gt;&#xA;&lt;p&gt;![[Drawing 2026-11-26 12.16.00.excalidraw|600]]&#xA;I&amp;rsquo;ve slowly been figuring out how I want to differentiate from both my digital notes and my physical notebook, and I&amp;rsquo;m getting to a point where I&amp;rsquo;m happy with it. The method I&amp;rsquo;m planning is I will have three physical notebooks, two Moleskines and a Field Journal. One Moleskine is for general journaling and writing (see Cal Newport&amp;rsquo;s &amp;ldquo;Letters to Yourself&amp;rdquo; from Digital Minimalism), while the other is for fleshing out poetry ideas before I type them into the computer. The field journal is what I always keep on me in my pocket (such as when I&amp;rsquo;m at work or at school) and I can use it to quickly jot down poetry ideas or thoughts).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

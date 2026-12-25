@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Artificial-Intelligence on Matt Labrecque</title>
+		<link>http://localhost:1313/tags/artificial-intelligence/</link>
+		<description>Recent content in Artificial-Intelligence on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202612222047-on-the-second-brain/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202612222047-on-the-second-brain/</guid>
+				<description>&lt;h3 id=&#34;202612222047-on-the-second-brain&#34;&gt;202612222047-on-the-second-brain&lt;/h3&gt;&#xA;&lt;p&gt;I do sometimes find it hard to watch when I see people automating their entire note taking/self-reflection workflors by using tools such as Claude Code and Obsidian, then acting like it&amp;rsquo;s connecting their knowledge in ways they never would have thought of doing. I&amp;rsquo;m also aware that this sounds slightly hypocritical coming from me, as I use Obsidian and will automate data processing within my database using tools such as Hermes. But I think one can make an active separation between the two use cases.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202612222109-on-the-split-between-tedium-and-cognition/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202612222109-on-the-split-between-tedium-and-cognition/</guid>
+				<description>&lt;h3 id=&#34;202612222109-on-the-split-between-tedium-and-cognition&#34;&gt;202612222109-on-the-split-between-tedium-and-cognition&lt;/h3&gt;&#xA;&lt;p&gt;I was speaking with Ingrid yesterday about Cal Newport and his idea of how we should use LLMs and AI to &amp;ldquo;automate tedium and not cognition&amp;rdquo; and Ingrid brought up a fantastic point by simply asking how does one know when tedium ends and cognition begins?&lt;/p&gt;&#xA;&lt;p&gt;I think it&amp;rsquo;s a good question to ask, as in many cases it isn&amp;rsquo;t as clear cut as many people like to think: One might think they&amp;rsquo;re automating tedium by having AI write boilerplate code, but what if they&amp;rsquo;re introducting a concept they&amp;rsquo;re not familiar with (such as writing git calls in go using &lt;code&gt;go-git&lt;/code&gt;?) Or if they&amp;rsquo;re automating inventory management of their zettelkasten but introducing LLM generated notes that they haven&amp;rsquo;t fully automated themselves?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

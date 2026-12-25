@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Second-Brains on Matt Labrecque</title>
+		<link>http://localhost:1313/tags/second-brains/</link>
+		<description>Recent content in Second-Brains on Matt Labrecque</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/tags/second-brains/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/writing/202612222047-on-the-second-brain/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/writing/202612222047-on-the-second-brain/</guid>
+				<description>&lt;h3 id=&#34;202612222047-on-the-second-brain&#34;&gt;202612222047-on-the-second-brain&lt;/h3&gt;&#xA;&lt;p&gt;I do sometimes find it hard to watch when I see people automating their entire note taking/self-reflection workflors by using tools such as Claude Code and Obsidian, then acting like it&amp;rsquo;s connecting their knowledge in ways they never would have thought of doing. I&amp;rsquo;m also aware that this sounds slightly hypocritical coming from me, as I use Obsidian and will automate data processing within my database using tools such as Hermes. But I think one can make an active separation between the two use cases.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

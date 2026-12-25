@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-us">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neovim Config · Matt Labrecque</title>
+  <link rel="icon" type="image/svg+xml" href="/ml-favicon.svg">
+  
+  <link rel="stylesheet" href="/css/kanagawa.01a63592c7d8ccd3d8ad61c5a4d7ff12068e1c3f6586ce6b86e7bb3cdecb8416.css">
+</head>
+<body>
+  <main>
+    <header class="site-header">
+    <div class="site-title">
+      <svg viewBox="0 0 64 64" width="48" height="48" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="62" height="62" rx="3" ry="3" stroke="currentColor" stroke-width="2"/>
+        <path d="M17 44 V20 L27 33 L37 20 V44 H47" stroke="currentColor" stroke-width="4"
+              stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2"/>
+      </svg>
+      <span>Matt Labrecque</span>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href='/'>About</a>
+      <a href='/writing/' aria-current="location">Writing</a>
+      <a href='/projects/'>Projects</a>
+    </nav>
+</header>
+
+    
+  <article class="prose">
+    <h1>Neovim Config</h1>
+    <p>The Neovim config lives at <code>~/.config/nvim</code> and is a single <code>init.lua</code> — no plugin manager, no lazy loading. It uses Neovim&rsquo;s built-in <code>vim.pack.add()</code> for plugins, with <code>nvim-pack-lock.json</code> pinning revisions. The whole thing is built around one plugin, <strong>mini.nvim</strong>, plus an LSP config and a colorscheme.</p>
+<h2 id="general-settings">General settings</h2>
+<p>Set as <code>vim.o</code> options at the top of <code>init.lua</code>:</p>
+<ul>
+<li>Line numbers on, and relative (<code>number</code> + <code>relativenumber</code>)</li>
+<li>No swap file (<code>swapfile = false</code>)</li>
+<li>Smooth scrolling on (<code>smoothscroll = true</code>)</li>
+<li>No mode shown in the command line (<code>showmode = false</code>) — the statusline shows the mode instead</li>
+<li>2-space tabs (<code>tabstop = 2</code>)</li>
+<li>80-column text: <code>textwidth = 80</code> with a <code>colorcolumn</code> at 80</li>
+</ul>
+<h2 id="plugins">Plugins</h2>
+<p>Installed via <code>vim.pack.add()</code>:</p>
+<ul>
+<li>
+<p><strong>kanagawa.nvim</strong> — colorscheme, set with <code>vim.cmd.colorscheme('kanagawa')</code></p>
+</li>
+<li>
+<p><strong>nvim-lspconfig</strong> — ships LSP configs; the language binaries are installed separately</p>
+</li>
+<li>
+<p><strong>mini.nvim</strong> — supplies everything else</p>
+</li>
+</ul>
+<p>LSP servers enabled with <code>vim.lsp.enable()</code>: <code>gopls</code> (Go), <code>clangd</code> (C/C++), <code>pyright</code> (Python), <code>julials</code> (Julia), and <code>fortls</code> (Fortran).</p>
+<p>Note: <code>nvim-pack-lock.json</code> still lists older plugins (<code>autoclose.nvim</code>, <code>markdown-preview.nvim</code>, <code>nvim-treesitter</code>, <code>obsidian.nvim</code>, <code>render-markdown.nvim</code>, <code>snacks.nvim</code>, <code>typst-preview.nvim</code>) from a previous config; they&rsquo;re no longer added by <code>init.lua</code>.</p>
+<h2 id="mininvim-modules">mini.nvim modules</h2>
+<p>Setup happens in <code>init.lua</code> with one <code>require('&lt;module&gt;').setup()</code> per module:</p>
+<ul>
+<li>
+<p><strong>mini.icons</strong> — file-type icons used by the statusline and pickers</p>
+</li>
+<li>
+<p><strong>mini.starter</strong> — start screen</p>
+</li>
+<li>
+<p><strong>mini.statusline</strong> — custom statusline (see below)</p>
+</li>
+<li>
+<p><strong>mini.files</strong> — file explorer</p>
+</li>
+<li>
+<p><strong>mini.pick</strong> — fuzzy finder for files, grep, buffers, help</p>
+</li>
+<li>
+<p><strong>mini.git</strong> — git status in signs and statusline</p>
+</li>
+<li>
+<p><strong>mini.diff</strong> — diff/sign indicators</p>
+</li>
+<li>
+<p><strong>mini.completion</strong> — LSP-driven completion</p>
+</li>
+<li>
+<p><strong>mini.pairs</strong> — auto-close bracket pairs</p>
+</li>
+</ul>
+<h2 id="custom-statusline">Custom statusline</h2>
+<p>The statusline overrides mini&rsquo;s default layout with a custom <code>content.active</code> function:</p>
+<ul>
+<li>
+<p><strong>Left:</strong> mode-colored group with a file-type icon, the file name (<code>%t</code>), and a <code>●</code> when the buffer is modified</p>
+</li>
+<li>
+<p><strong>Then:</strong> git branch name (from <code>vim.b.minigit_summary</code>) in the devinfo highlight</p>
+</li>
+<li>
+<p><strong>Fill:</strong> <code>%&lt;</code> / <code>%=</code> keep the middle empty</p>
+</li>
+<li>
+<p><strong>Right:</strong> scroll percentage — computed manually as <code>(line - 1) * 100 / (last - 1)</code> so line 1 reads 0% instead of 1% — then cursor <code>line:col</code> in the mode color</p>
+</li>
+</ul>
+<h2 id="keymaps">Keymaps</h2>
+<p>Leader-based mappings, all documented with <code>desc</code>:</p>
+<table>
+	<thead>
+			<tr>
+					<th>Keymap</th>
+					<th>Action</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>&lt;leader&gt;ff</code></td>
+					<td>Pick files</td>
+			</tr>
+			<tr>
+					<td><code>&lt;leader&gt;fg</code></td>
+					<td>Live grep (<code>Pick grep_live</code>)</td>
+			</tr>
+			<tr>
+					<td><code>&lt;leader&gt;fb</code></td>
+					<td>Pick buffers</td>
+			</tr>
+			<tr>
+					<td><code>&lt;leader&gt;fh</code></td>
+					<td>Pick help tags</td>
+			</tr>
+			<tr>
+					<td><code>&lt;leader&gt;fr</code></td>
+					<td>Resume last picker</td>
+			</tr>
+			<tr>
+					<td><code>&lt;leader&gt;e</code></td>
+					<td>MiniFiles explorer, rooted at the current file</td>
+			</tr>
+			<tr>
+					<td><code>&lt;leader&gt;E</code></td>
+					<td>MiniFiles explorer, rooted at the cwd</td>
+			</tr>
+	</tbody>
+</table>
+
+  </article>
+
+  </main>
+</body>
+</html>
